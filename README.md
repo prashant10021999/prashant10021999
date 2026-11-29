@@ -5,7 +5,9 @@ I teach physics for JEE Advanced and Physics Olympiads. I put together [chapterw
 
 I'm especially interested in what polarised light can tell us about materials. On GitHub, I explore that through [polarimetric imaging](https://github.com/prashant10021999/Polarimetric-Imaging_Stratified_media) and [Monte Carlo simulations of light scattering](https://github.com/prashant10021999/MonteCarlo_Polarization). I've also worked on [satellite image analysis](https://github.com/prashant10021999/GeoSpatial-Data-Analysis) and [3D reconstruction](https://github.com/prashant10021999/3D-Reconstruction).
 
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+<p align="center">
+  <img alt="coding" width="400" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+</p>
 
 - 📫 How to reach me **prashantkb2005@gmail.com**
 
